@@ -1,5 +1,3 @@
-# HomeLab SOW
-
 ### Anyone has permission to bug-hunt / Pentest my home-lab within scope as long as they notify me before they start and disclose any findings. If A finding is deemed interesting or useful, I may buy you a beer or a coffee!
 
 ## Notification:
@@ -28,4 +26,7 @@
 - Email: bughunt@ccaves.net
 - Signal: cosmicgumbo.40
 - Discord: cosmicgumbo
-# Please check back in for the most up to date scope, this could change based on owned domains or IPs.
+
+## I may occasionally leave up vulnerable services on purpose for fun. Discovery is up to you.
+
+## Please check back in for the most up to date scope, this could change based on owned domains or IPs.
